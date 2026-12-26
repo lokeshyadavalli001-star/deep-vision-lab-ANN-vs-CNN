@@ -215,7 +215,7 @@ Models will be evaluated using:
 
 ---
 
-## 🌱 Project Vision
+##  Project Vision
 
 The long-term goal of Deep Vision Lab is to build a strong understanding of deep learning, from mathematical foundations and neural network internals to production-oriented model development.
 
