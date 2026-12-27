@@ -1,8 +1,3 @@
-# Core libraries used by the Deep Vision Lab notebooks.
-# Google Colab often provides these packages already.
-# For strict reproducibility, record the exact versions from the runtime
-# with:  pip freeze  (or selectively: pip show tensorflow numpy scikit-learn)
-
 tensorflow
 numpy
 pandas
